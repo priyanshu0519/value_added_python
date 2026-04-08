@@ -1,10 +1,10 @@
 # EXPERIMENT No. 8: Prime Number Check
 
 ## AIM
-- To check whether a number is prime or not.
+# - To check whether a number is prime or not.
 
-## SOURCE CODE
-```python
+# ## SOURCE CODE
+# ```python
 num=int(input("Enter number: "))
 if num>1:
     for i in range(2,num):
@@ -15,12 +15,12 @@ if num>1:
         print("Prime")
 else:
     print("Not Prime")
-```
+# ```
 
-## OUTPUT
-```
-Displays whether number is prime.
-```
+# ## OUTPUT
+# ```
+# Displays whether number is prime.
+# ```
 
-## RESULT
-Program executed successfully.
+# ## RESULT
+# Program executed successfully.

@@ -1,10 +1,10 @@
 # EXPERIMENT No. 15: Character Counter
 
 ## AIM
-- To count vowels, consonants, digits, and special characters.
+# - To count vowels, consonants, digits, and special characters.
 
-## SOURCE CODE
-```python
+# ## SOURCE CODE
+# ```python
 s=input("Enter string: ")
 v=c=d=sp=0
 for ch in s:
@@ -14,12 +14,12 @@ for ch in s:
     elif ch.isdigit(): d+=1
     else: sp+=1
 print(v,c,d,sp)
-```
+# ```
 
-## OUTPUT
-```
-Displays counts.
-```
+# ## OUTPUT
+# ```
+# Displays counts.
+# ```
 
-## RESULT
-Program executed successfully.
+# ## RESULT
+# Program executed successfully.

@@ -1,10 +1,10 @@
 # EXPERIMENT No. 6: Menu Driven Calculator
 
 ## AIM
-- To implement if-elif ladder.
+# - To implement if-elif ladder.
 
-## SOURCE CODE
-```python
+# ## SOURCE CODE
+# ```python
 print("1.Add 2.Subtract 3.Multiply 4.Divide")
 ch = int(input("Enter choice: "))
 a = int(input("Enter first number: "))
@@ -20,7 +20,7 @@ elif ch == 4:
     print("Result:", a/b)
 else:
     print("Invalid choice")
-```
+# ```
 
-## RESULT
-Calculator operations performed successfully.
+# ## RESULT
+# Calculator operations performed successfully.
